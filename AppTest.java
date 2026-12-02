@@ -8,7 +8,7 @@ public class AppTest {
         System.out.println("Value of b = " + b);
         System.out.println("Sum = " + sum);
 
-        if (sum == 30) {
+        if (sum == 300) {
             System.out.println("Test passed.");
         }else{
             throw new RuntimeException("Test failed.");
